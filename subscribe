@@ -2,9 +2,4 @@
 #subscription-userinfo: expire=4102444800
 #profile-update-interval: 1
 
-vless://1b1c136a-e30e-4530-b2d0-74212b68b7a4@177.3.255.11:443?encryption=none&security=reality&sni=ite.photocdn.ru&fp=firefox&pbk=HbIz28-BR-H9tirOvsXVaqYoNvUDt0oz1ejYenGd3Qw&sid=9174abcee68098ca&type=tcp&flow=xtls-rprx-vision#Польша%20🇵🇱
-vless://ef01e432-ae31-420b-8ece-37fb53441595@201.24.53.160:443?encryption=none&security=reality&sni=nak.photocdn.ru&fp=firefox&pbk=ei0x4lmuQwuTCJHGjvNxa-7KVH0_iSrDiVwlIInDyGE&sid=0b8bef328f64bd&type=tcp&flow=xtls-rprx-vision#Франция%20🇫🇷
-vless://fd3f41ad-09b9-4148-83e0-a56c3a246b3d@143.246.194.228:443?encryption=none&security=reality&sni=wjf.videostreamer.ru&fp=firefox&pbk=kO01T0iYGGTLWf3pkG9xNg6B6YvLxDUxeJaDEkEW6DE&sid=fc&type=tcp&flow=xtls-rprx-vision#Швеция%20🇸🇪
-vless://0eadaf7f-d5f5-4e68-88d8-bdfe9aed4849@201.24.52.191:443?encryption=none&security=reality&sni=wa.photocdn.ru&fp=firefox&pbk=6aNQNOIhl8zXnjKoa9UWDdWNth04__ZKE7McmpN7bFQ&sid=68&type=tcp&flow=xtls-rprx-vision#Нидерланды%20🇳🇱
-vless://8c48fc91-b227-4cdb-b3e1-7e948cf835e3@85.208.87.222:443?encryption=none&security=reality&sni=expressplitka.ru&fp=firefox&pbk=CYbTcIOofFh-MndCO9czg_mUjmS7x7wUCvUsg4GToTk&sid=61&type=tcp&flow=xtls-rprx-vision#Германия%20🇩🇪
-vless://89d7cf79-7196-45e1-9dd8-4090074e0b7c@201.51.11.24:443?encryption=none&security=reality&sni=tutorplatform.ru&fp=firefox&pbk=FkZaV4dadWXGUcCSasWJ1tkfGMHTWRgc0q8sb008YE4&sid=53960e8f0a7a81&type=tcp&flow=xtls-rprx-vision#США%20🇺🇸
+vless://5a4353b0-f24b-479e-8678-55cffdf9feb0@edge1.volkswagenman.ru:2096?encryption=none&security=tls&sni=edge1.volkswagenman.ru&fp=chrome&alpn=h2&type=grpc&serviceName=edge1#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F
